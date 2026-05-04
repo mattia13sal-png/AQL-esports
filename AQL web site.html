@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Remica | AQL esports</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; background: linear-gradient(135deg, #0a0e27 0%, #1a1f3a 100%); color: #e0e0e0; }
+    header { background: linear-gradient(90deg, #1a1f3a 0%, #2d2d44 100%); padding: 1rem 2rem; display: flex; justify-content: space-between; align-items: center; border-bottom: 3px solid #ff006e; }
+    .logo { color: #ff006e; text-decoration: none; font-size: 1.8rem; font-weight: bold; }
+    nav { display: flex; gap: 1.2rem; }
+    nav a { color: #e0e0e0; text-decoration: none; font-weight: 600; }
+    nav a:hover { color: #ff006e; }
+    .hero { padding: 4rem 2rem; text-align: center; }
+    .hero h1 { font-size: 3rem; color: #ff006e; margin-bottom: 1rem; }
+    .hero p { font-size: 1.1rem; color: #cfcfcf; max-width: 800px; margin: 0 auto; }
+    main { max-width: 1000px; margin: 0 auto; padding: 2rem; }
+    .profile { background: linear-gradient(135deg, rgba(255, 0, 110, 0.08), rgba(0, 191, 255, 0.08)); border: 2px solid #ff006e; border-radius: 18px; padding: 2rem; }
+    .profile h2 { color: #ff006e; margin-bottom: 1rem; }
+    .profile p { color: #d0d0d0; margin-bottom: 1rem; }
+    .section-title { margin-top: 2rem; color: #00bfff; }
+    .social-links { display: flex; flex-wrap: wrap; gap: 1rem; margin-top: 1rem; }
+    .social-link { display: inline-flex; align-items: center; gap: 0.5rem; padding: 0.9rem 1.2rem; border-radius: 999px; background: #1a1f3a; color: #fff; text-decoration: none; border: 1px solid rgba(255,255,255,0.08); }
+    .social-link:hover { background: #00bfff; }
+    .achievement-list { list-style: disc inside; color: #d0d0d0; margin-top: 1rem; }
+    .back-link { display: inline-block; margin-top: 2rem; color: #ff006e; text-decoration: none; }
+    .back-link:hover { text-decoration: underline; }
+    footer { padding: 2rem; text-align: center; color: #888; }
+    @media (max-width: 768px) { header { flex-direction: column; align-items: flex-start; } .hero h1 { font-size: 2.5rem; } }
+  </style>
+</head>
+<body>
+  <header>
+    <a class="logo" href="index.html">⚡ AQL esports</a>
+    <nav>
+      <a href="index.html#home">Home</a>
+      <a href="index.html#teams">Teams</a>
+      <a href="roster.html">Roster</a>
+      <a href="index.html#games">Games</a>
+      <a href="index.html#news">News</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <h1>Remica Profile</h1>
+    <p>Discover Remica's achievements, team strengths, and direct social links.</p>
+  </section>
+
+  <main>
+    <div class="profile">
+      <h2>Remica</h2>
+      <p>Remica is AQL esports’ leading Brawl Stars squad, known for aggressive rotations, strong mid-game control, and clutch team fights.</p>      <p class="section-title">Roster Players</p>
+      <ul class="achievement-list">
+        <li><strong>Marko Petrovic</strong> - Serbia (IGL) - In-game Leader with exceptional shot-calling</li>
+        <li><strong>Nikola Jankovic</strong> - Serbia (Attacker) - Aggressive gameplay specialist</li>
+        <li><strong>Milos Radic</strong> - Serbia (Support) - Map control expert</li>
+        <li><strong>Stefan Novak</strong> - Serbia (Flex) - Versatile player with strong mechanics</li>
+        <li><strong>Dejan Milic</strong> - Serbia (Reserve) - Rising talent and strategic depth</li>
+      </ul>      <p class="section-title">Roster Achievements</p>
+      <ul class="achievement-list">
+        <li>Regional Champions 2026</li>
+        <li>Brawl Stars League Season 9 — Top 3 finish</li>
+        <li>Highest attack rating in the regional season</li>
+        <li>Most successful comeback matches</li>
+      </ul>
+      <p class="section-title">Social Links</p>
+      <div class="social-links">
+        <a class="social-link" href="#" target="_blank">𝕏 @AQLRemica</a>
+        <a class="social-link" href="#" target="_blank">💬 Discord</a>
+        <a class="social-link" href="#" target="_blank">▶ YouTube</a>
+        <a class="social-link" href="#" target="_blank">📷 Instagram</a>
+      </div>
+      <a class="back-link" href="roster.html">← Back to Roster</a>
+    </div>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 AQL esports Organization</p>
+  </footer>
+</body>
+</html>
